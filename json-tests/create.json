@@ -1,0 +1,8 @@
+{
+  "templateId": "5c4aeeb4eecadc4e9cf1a4e0f8f915889ab382f0121155ccf86505da6d50a28b:Main:Asset",
+  "payload": {
+    "issuer": "Alice::12206c18aaae3e3e4e601a1c03750ac8dbc6ecd7f8aeb8369b78f1d3f2b40281ef17",
+    "owner": "Alice::12206c18aaae3e3e4e601a1c03750ac8dbc6ecd7f8aeb8369b78f1d3f2b40281ef17",
+    "name": "Example Asset Name"
+  }
+}
